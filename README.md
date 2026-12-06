@@ -1,4 +1,4 @@
-![render](docs/render.jpg)
+![image](./images/image1.jpg)
 
 Apple II Motherboard (Revision 0)
 =================================
