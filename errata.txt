@@ -1,0 +1,40 @@
+Errors found in the Red Book schematics
+=======================================
+
+U69 6 (H14): NC in schematic, GND in imported PCB
+  /Y (three-state output)
+  
+U30 5 (H2): ɸ0 in schematic, ɸ1 in imported PCB
+  E2 (active-low input)
+  
+U32 1 (J1): ɸ1 in schematic, ɸ0 in imported PCB
+  S (input)
+  
+U12 1 (B1): SOFT5 in schematic, +5V in imported PCB
+  Mr (active-low input)
+  
+U64 1 (B5): SOFT5-8 in schematic, +5V in imported PCB
+  Mr (active-low input)
+
+U65 1 (B8): SOFT5-8 in schematic, SOFT5-11 in imported PCB
+  Mr (active-low input)
+
+U76 9 (A3): short between SOFT5-8 and +5V
+
+U32 (J1): pins 2 & 5 swapped, pins 3 & 6 swapped, pins 4 & 7 swapped
+
+resistor packs on muxed RAM address lines missing
+
+U70 1, 4, 10, and 13 (K13): not shown in schematic (NC assumed), SOFT5-11 in imported PCB
+  1: unit A /R (input)
+  4: unit A /S (input)
+  10: unit B /S (input)
+  13: unit B /R (input)
+
+U71 1, 4, 10, and 13 (K13): not shown in schematic (NC assumed), SOFT5-11 in imported PCB
+  1: unit A /R (input)
+  4: unit A /S (input)
+  10: unit B /S (input)
+  13: unit B /R (input)
+
+U81 1, 2, 7: not shown in schematic (NC assumed), SOFT5-11 in imported PCB

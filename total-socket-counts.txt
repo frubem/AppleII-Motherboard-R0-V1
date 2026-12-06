@@ -1,0 +1,8 @@
+If you want to socket all chips, make sure you have at least these quantities
+of sockets on hand:
+
+2 DIP-8
+12 DIP-14 (includes RAM configuration ports)
+61 DIP-16 (includes keyboard and joystick ports)
+7 DIP-24
+1 DIP-40
